@@ -1,6 +1,6 @@
 # PCA-EXP-5-MATRIX-MULTIPLICATION-USING-CUDA-AY-23-24
 <h3>AIM:</h3>To perform Matrix Multiplication using CUDA and check its performance with nvprof.
-<h3>ENTER YOUR NAME</h3> vishwqajith p
+<h3>ENTER YOUR NAME</h3 VISHWAJITH P
 <h3>ENTER YOUR REGISTER NO</h3> 212225220122
 <h3>EX. NO</h3> 5
 <h3>DATE</h3> 30/11/26
